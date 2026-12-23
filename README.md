@@ -1,2 +1,2 @@
 # .github
-Baseplot brings event planners, production teams and vendors together on one live site plan.
+The single pane of glass for the whole event. Planning to execution. [baseplot.ai](https://baseplot.ai/)

@@ -1,13 +1,15 @@
-[![Illustration of a long dinner table set at the edge of a canvas tent in a mountain meadow, guests talking as the sun drops behind the ridge](https://raw.githubusercontent.com/baseplot/.github/main/profile/gala.webp)](https://baseplot.ai/example)
+# The single pane of glass for the whole event.
 
-# Where should the dinner tent go?
+Planning to execution. [Baseplot](https://baseplot.ai/) puts you, your vendors and crew leads on one site plan. It's for freelance planners, event production companies and creative directors working weddings, festivals, venues and corporate events.
 
-The caterer wants a short walk from the kitchen. The client wants a view of the sunset. The stage crew still needs a way in.
+<a href="https://baseplot.ai/example"><picture><source media="(max-width: 500px)" srcset="https://raw.githubusercontent.com/baseplot/.github/main/profile/mossbank-plan-phone.webp"><img src="https://raw.githubusercontent.com/baseplot/.github/main/profile/mossbank-plan.webp" width="100%" alt="One site plan drawn over an aerial image, holding the whole event: shuttle stop, check-in, restroom trailers, food trucks, main tent and tables, two stages, bars, prep tent, crew cover and generator yard"></picture></a><br><sub>Mossbank Meadow is a fictional example. Aerial: USGS / USDA NAIP. No endorsement or venue partnership.</sub>
 
-**[Baseplot](https://baseplot.ai/) gives event planners and production crews one live site plan.** Describe the site to the assistant or start with an aerial image. Review the draft, try different spots in 2D, then check the view in 3D.
+Start with the site. An aerial image or a written brief gives you a draft to review. Then put the whole event on it, indoors or out, from the shuttle stop to the generator yard. Work in 2D and check it in 3D.
 
-Each vendor works on an assigned layer. You see the whole site. Move the tent and the crew lead sees its new position on a phone.
+Each vendor works on its own layer: tents, stage, power, catering, restrooms, ticketing, food trucks, fencing, load-in. The tent vendor can't move the stage. You see the whole site.
 
-[Explore Mossbank Meadow](https://baseplot.ai/example), a fictional event site with indoor and outdoor plans.
+On event day, crew leads open their layer on a phone. Move something and they see where it went.
 
-**[Request private beta access](https://baseplot.ai/beta/)**
+[Open Mossbank Meadow](https://baseplot.ai/example) and look around.
+
+The planner and crew lead views are live today. **[Request private beta access](https://baseplot.ai/beta/)**
